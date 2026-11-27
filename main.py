@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "He practiced the same three chords for a year; tonight, at his daughter's wedding, his hands didn't shake once."
+LINE = "He practiced the same three chords for a year on a borrowed guitar; tonight, at his daughter's wedding, his hands didn't shake once."
 
 
 def main() -> None:
